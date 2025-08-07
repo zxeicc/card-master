@@ -1,0 +1,172 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Poppins", sans-serif;
+} 
+section{
+    min-height: 100vh;
+    height: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(52, 16, 84);
+    perspective: 1000px;
+
+}
+section::before{
+    content: "";
+    position: absolute;
+    height: 240px;
+    width: 240Px;
+    background: linear-gradient(90deg , #9C27B0, #F3F5F5);
+    border-radius: 50%;
+    transform: translate(150px, 100px);
+
+}
+
+section::after{
+    content: "";
+    position: absolute;
+    height: 240px;
+    width: 240Px;
+    background: linear-gradient(90deg , #9C27B0, #F3F5F5);
+    border-radius: 50%;
+    transform: translate(-150px, -100px);
+    
+}
+.card-master{
+z-index: 100;
+width: 375px;
+height: 225px;
+position: relative;
+text-transform:capitalize;
+letter-spacing: 1px;
+color: #FFFFFF;
+transform-style:preserve-3d ;
+transition: 0.6S;
+
+}
+.card-master:hover{
+    transform: rotateY(180deg);
+
+}
+.card-master .CARD {
+    height: 100%;
+    position: absolute;
+    width: 100%;  
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(25px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 25px 45px rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    font-family: "Poppins", sans-serif;
+    backface-visibility:hidden;
+    }
+.card-master .FF {
+
+    height: 100%;
+    width: 100%;  
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(25px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 25px 45px rgba(255, 255, 255, 0.1);
+    padding: 15px 25px 25px 25px;
+        border: none; 
+        transform: rotatey(180deg);
+        backface-visibility: hidden;
+}
+
+.FF H6{
+    font-size: 8px;
+
+}
+.STRIP{
+    position: absolute;
+    height: 45px;
+    width: 100%;
+    background-color: black;
+    left: 0px;bottom: px;
+}
+.CARD .LOGO{
+    display: flex;
+    justify-content:flex-start;
+    gap: 10px;
+    padding: 5px;
+}
+.CARD .LO{
+    width: 48px;
+    height: auto;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    margin: 10x;
+
+ 
+}
+.FF .SIG{
+    margin-top: 80px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 40px;
+    width: 85%;
+    border-radius: 6px;
+    background: repeating-linear-gradient(#FFFFFF ,#FFFFFF 3px ,#FFFFFF 0px ,#efefef 0px ,#efefef 9px);
+    
+}
+.SIG .I{
+    color: black;
+    padding: 4px 6px;
+    border-radius: 4px;
+    margin-right: -30px;
+    font-size: 12px;
+    background-color: #FFFFFF; 
+    margin-top: 10px;
+    z-index: -1;
+}
+
+.FF h5{
+    margin-top: 15px;
+    font-size: 8px;
+}
+
+header .CHIP{
+    width: 50px;
+
+
+}
+
+    .title{
+    font-size: 16px;
+
+    font-weight: 400;
+    padding: 3px;
+}
+.CARD .INFO{
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-top:40px ;
+}
+h6{
+    font-size: 10px;
+    font-weight: 400;
+}
+.NAME .NOM{
+    font-size: 18px;
+    letter-spacing: 1px;
+     margin-top: 10px;  
+}
+.NAME .NUM{
+    font-size: 18px;
+    letter-spacing: 1px;}
+     
+
+
